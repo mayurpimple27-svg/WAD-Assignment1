@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="registration">
+    <form onsubmit="return checkPassword()">
+        <h2>Create Account</h2>
+
+        <div class="field">
+            <label for="userid">User ID</label>
+            <input type="text" id="userid" required>
+        </div>
+
+        <div class="field">
+            <label for="password">Password</label>
+            <input type="password" id="password" required>
+        </div>
+
+        <div class="field">
+            <label for="confirm">Confirm Password</label>
+            <input type="password" id="confirm" required>
+        </div>
+
+        <input type="submit" value="Register">
+    </form>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

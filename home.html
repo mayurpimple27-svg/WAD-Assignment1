@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>PICT – Pune Institute of Computer Technology</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style1.css">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">
+                <img src="PICT-Logo.jpg" width="30" class="rounded-circle me-2">
+                PICT PUNE
+            </a>
+
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="nav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#features">Features</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#toppers">Rank Holders</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#stats">Statistics</a></li>
+                </ul>
+
+
+                <button class="btn btn-outline-light ms-3" onclick="logout()">Logout</button>
+            </div>
+        </div>
+    </nav>
+
+    <div class="hero">
+        <div class="container">
+            <h1 class="display-5">Welcome to PICT</h1>
+            <p class="lead">
+                Pune Institute of Computer Technology is a premier engineering institute
+                known for academic excellence and outstanding placements since 1983.
+            </p>
+        </div>
+    </div>
+
+    <section id="features">
+        <div class="container">
+            <h2 class="title">Why PICT?</h2>
+
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card card-box p-4 text-center">
+                        <div class="h1 text-primary">📘</div>
+                        <h4>Academic Excellence</h4>
+                        <p class="text-muted">Strong technical fundamentals.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card card-box p-4 text-center">
+                        <div class="h1 text-primary">💼</div>
+                        <h4>Placement Record</h4>
+                        <p class="text-muted">98% placement with top companies.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card card-box p-4 text-center">
+                        <div class="h1 text-primary">🔬</div>
+                        <h4>Research Labs</h4>
+                        <p class="text-muted">AI, ML & Data Science labs.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="toppers" class="bg-light">
+        <div class="container">
+            <h2 class="title">University Rank Holders</h2>
+
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card card-box p-4 text-center">
+                        <div class="avatar">A</div>
+                        <h5>Mayur Pimple</h5>
+                        <p class="fw-bold text-primary">CGPA: 9.92</p>
+                        <small class="text-muted">Computer Engg (2023)</small>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card card-box p-4 text-center">
+                        <div class="avatar">M</div>
+                        <h5>Manas Patil</h5>
+                        <p class="fw-bold text-primary">CGPA: 9.96</p>
+                        <small class="text-muted">IT (2022)</small>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card card-box p-4 text-center">
+                        <div class="avatar">R</div>
+                        <h5>Shubham Rade</h5>
+                        <p class="fw-bold text-primary">CGPA: 9.85</p>
+                        <small class="text-muted">E&TC (2021)</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="stats" class="stats">
+        <div class="container">
+            <h2 class="mb-5">Year-wise Highest CGPA</h2>
+
+            <div class="row">
+                <div class="col-md-3 col-6 mb-3">
+                    <div class="stat">
+                        <h3>9.94</h3>2024
+                    </div>
+                </div>
+                <div class="col-md-3 col-6 mb-3">
+                    <div class="stat">
+                        <h3>9.92</h3>2023
+                    </div>
+                </div>
+                <div class="col-md-3 col-6 mb-3">
+                    <div class="stat">
+                        <h3>9.89</h3>2022
+                    </div>
+                </div>
+                <div class="col-md-3 col-6 mb-3">
+                    <div class="stat">
+                        <h3>9.85</h3>2021
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        © 2026 Pune Institute of Computer Technology
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+    <script>
+        checkLogin();
+    </script>
+
+</body>
+
+</html>
